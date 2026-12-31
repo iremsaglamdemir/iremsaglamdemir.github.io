@@ -43,10 +43,10 @@ export default function ResearchPage() {
   ]
 
   return (
-    <div className="h-screen bg-background text-foreground flex flex-col overflow-hidden">
+    <div className="min-h-screen bg-background text-foreground flex flex-col">
       <Navigation />
 
-      <main className="flex-1 overflow-y-auto">
+      <main className="flex-1">
         <div className="py-24 px-6">
           <div className="max-w-4xl mx-auto">
             <div className="flex items-center justify-between mb-4">
